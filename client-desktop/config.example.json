@@ -1,0 +1,27 @@
+{
+  "server_url": "http://localhost:8000",
+  "api_key": "change-this-to-a-long-random-secret",
+  "device_id": "desktop-pc",
+  "debounce_seconds": 3.0,
+  "verify_tls": true,
+  "games": [
+    {
+      "game_id": "pokemon_platinum",
+      "name": "Pokemon Platinum (MelonDS)",
+      "platform": "nds",
+      "local_path": "C:/Emulators/MelonDS/saves/Pokemon - Platinum Version.sav"
+    },
+    {
+      "game_id": "zelda_oot3d",
+      "name": "Zelda Ocarina of Time 3D (Azahar / Lime3DS)",
+      "platform": "3ds",
+      "local_path": "C:/Users/YourUser/AppData/Roaming/Azahar/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/00040000/00033500/data/00000001"
+    },
+    {
+      "game_id": "metroid_fusion",
+      "name": "Metroid Fusion (RetroArch mGBA)",
+      "platform": "gba",
+      "local_path": "C:/RetroArch/saves/Metroid Fusion (USA).srm"
+    }
+  ]
+}
