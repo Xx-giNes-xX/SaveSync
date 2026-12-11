@@ -1,0 +1,45 @@
+# Python / Backend / Desktop
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Backend runtime data
+backend/data/
+*.db
+*.sqlite3
+
+# Desktop local state & backups
+client-desktop/config.json
+client-desktop/.savesync_state.json
+*.bak
+*.bak.zip
+
+# 3DS build artifacts
+client-3ds/build/
+client-3ds/*.3dsx
+client-3ds/*.smdh
+client-3ds/*.elf
+client-3ds/*.cia
+
+# Flutter / Android
+client-mobile/.dart_tool/
+client-mobile/.packages
+client-mobile/build/
+client-mobile/.flutter-plugins
+client-mobile/.flutter-plugins-dependencies
+client-mobile/android/.gradle/
+client-mobile/android/local.properties
+client-mobile/android/app/build/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

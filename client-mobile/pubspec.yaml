@@ -1,0 +1,23 @@
+name: savesync_mobile
+description: SaveSync Android client with Storage Access Framework (SAF) support for retro & 3DS emulators.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  archive: ^3.6.1
+  crypto: ^3.0.6
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,27 @@
+{
+  "server_url": "https://savesync.tu-dominio.com",
+  "api_key": "change-this-to-a-long-random-secret",
+  "device_id": "n3ds-xl",
+  "verify_tls": true,
+  "ca_cert_path": "sdmc:/3ds/SaveSync/cacert.pem",
+  "games": [
+    {
+      "game_id": "pokemon_platinum",
+      "name": "Pokemon Platinum (NDS)",
+      "platform": "nds",
+      "local_path": "sdmc:/roms/nds/saves/Pokemon - Platinum Version.sav"
+    },
+    {
+      "game_id": "zelda_oot3d",
+      "name": "Zelda Ocarina of Time 3D (Checkpoint)",
+      "platform": "3ds",
+      "local_path": "sdmc:/3ds/Checkpoint/saves/0x00033500 The Legend of Zelda Ocarina of Time 3D/SaveSync"
+    },
+    {
+      "game_id": "metroid_fusion",
+      "name": "Metroid Fusion (GBA)",
+      "platform": "gba",
+      "local_path": "sdmc:/roms/gba/saves/Metroid Fusion.sav"
+    }
+  ]
+}
